@@ -31,4 +31,12 @@ GridNode computes size of each cell according to preferred Size of Children in s
 Empty cells have always size(0,0).
 GridNode determines grid Dimensions automatically.
 
+###GridHelper
+If you have to create big Formular, this may be challenging work to specify Rectangle for each Component.
+Class GridHelper is designed to make such work easy.
+First, you have to specify Grid Width. 
+Second, add each component and specify how much cells should it take (horizontally).
+
+
+
 
