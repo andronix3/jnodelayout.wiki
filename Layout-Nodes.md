@@ -11,7 +11,7 @@
 
 ###LeafNode
 
-Each LeafNode contains exactly one Component.
+Each *LeafNode* contains exactly one Component.
 *LeafNodes* are used only internally.
 
 ###HorizontalNode and VerticalNode
