@@ -26,5 +26,9 @@ For example Child added with Constraint
 
 will occupy top left Corner of target Container.
 
+###GridNode
+GridNode computes size of each cell according to preferred Size of Children in same row and same column.
+Empty cells have always size(0,0).
+GridNode determines grid Dimensions automatically.
 
 
