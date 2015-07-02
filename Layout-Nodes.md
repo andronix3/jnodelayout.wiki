@@ -38,5 +38,26 @@ First, you have to specify Grid Width.
 Second, add each component and specify how much cells should it take (horizontally).
 
 
+![GridNode Example](https://github.com/andronix3/jnodelayout/blob/master/images/GridNodeSample.jpg)
 
+The above form was created with following code:
+
+    GridHelper gridHelper = new GridHelper(this, "root", 9);
+
+    gridHelper.add(destPackageLabel, 2);
+    gridHelper.add(destPackageText, 5);
+    gridHelper.add(recursive, 2);
+
+    gridHelper.add(outputDirectoryLabel, 2);
+    gridHelper.add(outputDirectoryText, 6);
+    gridHelper.add(outputDirectoryButton, 1);
+
+    gridHelper.add(sourceDirectoryLabel, 2);
+    gridHelper.add(sourceDirectoryText, 6);
+    gridHelper.add(sourceDirectoryButton, 1);
+
+    gridHelper.add(defaultTypeLabel, 2);
+    gridHelper.add(defaultTypeText, 5);
+
+    gridHelper.add(go, 2);
 
