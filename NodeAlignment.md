@@ -9,4 +9,5 @@ NodeAlignment
 + TOP               x                        x                                x
 + BOTTOM            x                        x                                x
 + STRETCHED         x           x            x               x                x
+
 ---
